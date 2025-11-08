@@ -1,0 +1,1 @@
+/home/oussama/.config/omarchy/current/theme/neovim.lua
